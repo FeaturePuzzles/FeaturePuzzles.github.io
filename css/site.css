@@ -63,8 +63,9 @@ a { color: var(--accent); }
 /* ── hero ───────────────────────────────────────────────────────────────── */
 .hero { padding: 68px 0 10px; text-align: center; }
 .venue {
-  margin: 0 0 20px; font-size: 11.5px; letter-spacing: .14em;
-  text-transform: uppercase; color: var(--fg-faint);
+  /* sits between subtitle and authors; stays under .authors (16.5px) */
+  margin: 22px 0 0; font-size: 15px; font-weight: 500; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--fg-dim);
 }
 .title {
   margin: 0; font: 500 clamp(44px, 7.2vw, 78px)/1.02 var(--serif);
